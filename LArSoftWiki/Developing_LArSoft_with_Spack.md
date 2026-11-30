@@ -104,8 +104,10 @@ Starting from a selected project:
 Creating a sub-spack freezes the list of environments that the local development version of Spack knows about. The list can be updated by creating symlinks back to the upstream spack environment list:
 ```
     cd <dev area>/spack/var/spack/environments
-    ln -s /cvmfs/larsoft.opensciencegrid.org/spack-fnal-v<VERSION NUMBER>/var/spack/environments/* .
+    ln -s /cvmfs/larsoft.opensciencegrid.org/spack-fnal-v<Spack VERSION NUMBER>/var/spack/environments/* .
 ```
+Get the current Spack version number:  `spack --version`
+
 ### Finding and editing a recipe file
 
 ```
