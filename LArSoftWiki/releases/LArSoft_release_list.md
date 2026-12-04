@@ -14,6 +14,7 @@ Release versions in **bold font** will be preserved according to the [production
 |-------------------|--------------------|------------|---------------------|------------------------------------------------------------|---------------------------|
 | future            |                    |            |                     |                                                            | [ Changes Expected for Future Releases](FutureChanges) |
 | **v10_04_07_03** | v10_00_05 | 12/01/2026 | MicroBooNE production release | Add Tau MCS fitter | [Release Notes](https://github.com/LArSoft/larsoft/releases/tag/v10_04_07_03) |
+| v11_01_00 | v11_00_01 | 12/04/2026 |  |  | [Release Notes](https://github.com/LArSoft/larsoft/releases/tag/v11_01_00) |
 | v11_00_00 | v11_00_00 | 11/13/2026 |  | **first release with art v3_15_01** | [Release Notes](https://github.com/LArSoft/larsoft/releases/tag/v11_00_00) |
 | v10_32_00 | v10_08_00 | 11/09/2026 |  |  | [Release Notes](https://github.com/LArSoft/larsoft/releases/tag/v10_32_00) |
 | v10_31_00 | v10_08_00 | 11/04/2026 |  |  | [Release Notes](https://github.com/LArSoft/larsoft/releases/tag/v10_31_00) |
